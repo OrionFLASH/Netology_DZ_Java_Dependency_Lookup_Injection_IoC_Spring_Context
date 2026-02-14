@@ -14,7 +14,7 @@
     <!-- В ветке feature/di-java: класс JavaConfig. В ветке feature/di-annotation: класс AnnotationConfig -->
     <context-param>
         <param-name>contextConfigLocation</param-name>
-        <param-value>ru.netology.servlets.config.JavaConfig</param-value>
+        <param-value>ru.netology.servlets.config.AnnotationConfig</param-value>
     </context-param>
 
     <listener>
